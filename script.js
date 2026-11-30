@@ -6,11 +6,11 @@ const data = {
   bemlar: {
     bar: 'Bem Lar — UI/UX Project',
     images: [
-      './fotos/Agenda.webp',
-      './fotos/DASHBOARD.webp',
-      './fotos/FINANCAS.webp',
-      './fotos/pagina-inicial-mobile.webp',
-      './fotos/persona_bemlar.webp'
+      './fotos/Agenda.png',
+      './fotos/DASHBOARD.png',
+      './fotos/FINANCAS.png',
+      './fotos/pagina-inicial-mobile.png',
+      './fotos/persona_bemlar.png'
     ],
     body: `
       <div class="case-layout">
@@ -18,7 +18,7 @@ const data = {
         <div class="case-carousel-wrap">
           <div class="project-carousel">
             <button class="carousel-arrow left" onclick="prevImage(event)" aria-label="Imagem anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-            <img id="carousel-img" src="./fotos/Agenda.webp" alt="Case Bem Lar" onerror="this.style.opacity='0.3';">
+            <img id="carousel-img" src="./fotos/Agenda.png" alt="Case Bem Lar" onerror="this.style.opacity='0.3';">
             <button class="carousel-arrow right" onclick="nextImage(event)" aria-label="Próxima imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
             <div class="carousel-dots" id="carousel-dots"></div>
           </div>
@@ -105,9 +105,9 @@ const data = {
   agrirs: {
     bar: 'AgriRs',
     images: [
-      './fotos/AgriRs_pgI.webp',
-      './fotos/AgriRs_Dest.webp',
-      './fotos/AgriRs_footer.webp',
+      './fotos/AgriRs_pgI.png',
+      './fotos/AgriRs_Dest.png',
+      './fotos/AgriRs_footer.png',
     ],
     body: `
       <div class="case-layout">
@@ -115,7 +115,7 @@ const data = {
         <div class="case-carousel-wrap">
           <div class="project-carousel">
             <button class="carousel-arrow left" onclick="prevImage(event)" aria-label="Imagem anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-            <img id="carousel-img" src="./fotos/AgriRs_pgI.webp" alt="Interface AgriRs">
+            <img id="carousel-img" src="./fotos/AgriRs_pgI.png" alt="Interface AgriRs">
             <button class="carousel-arrow right" onclick="nextImage(event)" aria-label="Próxima imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
             <div class="carousel-dots" id="carousel-dots"></div>
           </div>
@@ -189,8 +189,8 @@ const data = {
   aluramed: {
     bar: 'AluraMed — UI/UX Project',
     images: [
-      './fotos/AluraMED.webp',
-      './fotos/double_diamond.webp'
+      './fotos/AluraMED.png',
+      './fotos/double_diamond.png'
     ],
     body: `
       <div class="case-layout">
@@ -198,7 +198,7 @@ const data = {
         <div class="case-carousel-wrap">
           <div class="project-carousel">
             <button class="carousel-arrow left" onclick="prevImage(event)" aria-label="Imagem anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-            <img id="carousel-img" src="./fotos/AluraMED.webp" alt="AluraMed" onerror="this.style.opacity='0.3';">
+            <img id="carousel-img" src="./fotos/AluraMED.png" alt="AluraMed" onerror="this.style.opacity='0.3';">
             <button class="carousel-arrow right" onclick="nextImage(event)" aria-label="Próxima imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
             <div class="carousel-dots" id="carousel-dots"></div>
           </div>
